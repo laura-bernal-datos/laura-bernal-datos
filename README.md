@@ -21,8 +21,10 @@ Busco mi primera oportunidad como **Analista de Datos Junior** o **QA Tester** e
 **Testing & QA:** Pruebas manuales y de  regresión| Automatización con Selenium y Pytest| Pruebas de API (Postman) | Diseño de 
 casos de prueba | Reporte de bugs (Jira) | Pruebas cross-browser y responsive y móviles (Android Studio)| Partición de 
 equivalencia y valores límite 
+
 **Datos & Análisis:** Python (Pandas) | SQL / PosrgreSQL (consultas, JOIN, GROUP BY, HAVING) | Excel y Google Sheets | Análisis 
 exploratorio de datos (EDA) | Visualización de datos | Power BI y Tableau (en aprendizaje) 
+
 **Herramientas de desarrollo:** Git / GitHub | PyCharm | Android Studio | Google Colab | Jira
 
 ## Ahora mismo
