@@ -1,4 +1,4 @@
-# Laura Stefanaia Bernal 👋
+# Laura Stefania Bernal 👋
 
 **Ingeniera de Sistemas** y **Especialista en Ciencia de Datos y Analítica**, con formación como **QA Engineer** (TripleTen).  
 Busco mi primera oportunidad como **Analista de Datos Junior** o **QA Tester** en Colombia (Bogotá y Sabana Occidente, presencial, híbrido o remoto).
