@@ -1,6 +1,6 @@
-# Hola, soy Laura Bernal 👋
+# Laura Stefanaia Bernal 👋
 
-**Ingeniera de Sistemas** (UNAD, 2024) y **Especialista en Ciencia de Datos y Analítica** (UNAD, 2026), con formación como **QA Engineer** (TripleTen).  
+**Ingeniera de Sistemas** y **Especialista en Ciencia de Datos y Analítica**, con formación como **QA Engineer** (TripleTen).  
 Busco mi primera oportunidad como **Analista de Datos Junior** o **QA Tester** en Colombia (Bogotá y Sabana Occidente, presencial, híbrido o remoto).
 
 🌐 **Portafolio:** [laura-bernal-datos.github.io](https://laura-bernal-datos.github.io)  
@@ -16,11 +16,14 @@ Busco mi primera oportunidad como **Analista de Datos Junior** o **QA Tester** e
 | [Pruebas de API con Pytest](https://github.com/laura-bernal-datos/api_stand_tests) | QA | Python, Pytest, requests |
 | Optimización de inventarios en una tienda de ropa (próximamente) | Datos | Python, Pandas, Google Colab, Excel |
 
-## Herramientas
+## Habilidades Técnicas
 
-**Datos:** Python (Pandas) · SQL / PostgreSQL · Excel y Google Sheets · Análisis exploratorio · Power BI y Tableau (aprendiendo)  
-**QA:** Pruebas manuales · Casos de prueba · Reporte de bugs en Jira · Postman · Selenium · Pytest  
-**Otras:** Git y GitHub · Google Colab · PyCharm · Android Studio
+**Testing & QA:** Pruebas manuales y de  regresión| Automatización con Selenium y Pytest| Pruebas de API (Postman) | Diseño de 
+casos de prueba | Reporte de bugs (Jira) | Pruebas cross-browser y responsive y móviles (Android Studio)| Partición de 
+equivalencia y valores límite 
+**Datos & Análisis:** Python (Pandas) | SQL / PosrgreSQL (consultas, JOIN, GROUP BY, HAVING) | Excel y Google Sheets | Análisis 
+exploratorio de datos (EDA) | Visualización de datos | Power BI y Tableau (en aprendizaje) 
+**Herramientas de desarrollo:** Git / GitHub | PyCharm | Android Studio | Google Colab | Jira
 
 ## Ahora mismo
 
