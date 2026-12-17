@@ -11,19 +11,17 @@ Busco mi primera oportunidad como **Analista de Datos Junior** o **QA Tester** e
 
 | Proyecto | Área | Herramientas |
 | --- | --- | --- |
+| [Análisis de inventarios en una tienda de ropa (proyecto de grado)](https://github.com/laura-bernal-datos/analisis-inventario-tienda-ropa) | Datos | Python, Pandas, Google Colab, Excel |
+| [Portafolio de QA del bootcamp (sprints 1 a 9)](https://github.com/laura-bernal-datos/qa-bootcamp-tripleten) | QA | Casos de prueba, Jira, Postman, Android Studio, Linux, SQL |
 | [Urban Routes – automatización end-to-end](https://github.com/laura-bernal-datos/qa-project-Urban-Routes-es) | QA | Python, Selenium, Pytest, Page Object Model |
 | [Urban Grocers – pruebas de API](https://github.com/laura-bernal-datos/qa-project-Urban-Grocers-app-es) | QA | Postman, Python, Pytest, Jira |
 | [Pruebas de API con Pytest](https://github.com/laura-bernal-datos/api_stand_tests) | QA | Python, Pytest, requests |
-| Optimización de inventarios en una tienda de ropa (próximamente) | Datos | Python, Pandas, Google Colab, Excel |
 
 ## Habilidades Técnicas
 
-**Testing & QA:** Pruebas manuales y de  regresión| Automatización con Selenium y Pytest| Pruebas de API (Postman) | Diseño de 
-casos de prueba | Reporte de bugs (Jira) | Pruebas cross-browser y responsive y móviles (Android Studio)| Partición de 
-equivalencia y valores límite 
+**Testing & QA:** Pruebas manuales y de regresión | Automatización con Selenium y Pytest | Pruebas de API (Postman) | Diseño de casos de prueba | Reporte de bugs (Jira) | Pruebas cross-browser, responsive y móviles (Android Studio) | Partición de equivalencia y valores límite
 
-**Datos & Análisis:** Python (Pandas) | SQL / PosrgreSQL (consultas, JOIN, GROUP BY, HAVING) | Excel y Google Sheets | Análisis 
-exploratorio de datos (EDA) | Visualización de datos | Power BI y Tableau (en aprendizaje) 
+**Datos & Análisis:** Python (Pandas) | SQL / PostgreSQL (consultas, JOIN, GROUP BY, HAVING) | Excel y Google Sheets | Análisis exploratorio de datos (EDA) | Visualización de datos | Power BI y Tableau (en aprendizaje)
 
 **Herramientas de desarrollo:** Git / GitHub | PyCharm | Android Studio | Google Colab | Jira
 
