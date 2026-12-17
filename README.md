@@ -12,6 +12,7 @@ Busco mi primera oportunidad como **Analista de Datos Junior** o **QA Tester** e
 | Proyecto | Área | Herramientas |
 | --- | --- | --- |
 | [Análisis de inventarios en una tienda de ropa (proyecto de grado)](https://github.com/laura-bernal-datos/analisis-inventario-tienda-ropa) | Datos | Python, Pandas, Google Colab, Excel |
+| [Control de inventario y caja para un negocio (Excel)](https://github.com/laura-bernal-datos/control-inventario-negocio) | Datos | Excel, tablero, conciliación de caja |
 | [Portafolio de QA del bootcamp (sprints 1 a 9)](https://github.com/laura-bernal-datos/qa-bootcamp-tripleten) | QA | Casos de prueba, Jira, Postman, Android Studio, Linux, SQL |
 | [Urban Routes – automatización end-to-end](https://github.com/laura-bernal-datos/qa-project-Urban-Routes-es) | QA | Python, Selenium, Pytest, Page Object Model |
 | [Urban Grocers – pruebas de API](https://github.com/laura-bernal-datos/qa-project-Urban-Grocers-app-es) | QA | Postman, Python, Pytest, Jira |
